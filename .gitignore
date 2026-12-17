@@ -1,0 +1,8 @@
+# Local/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Extension packages and signing keys
+*.crx
+*.pem
