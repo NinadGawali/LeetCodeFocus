@@ -1,0 +1,70 @@
+:root {
+  color-scheme: light;
+  font: 15px/1.5 system-ui, sans-serif;
+  background: #f7f9fc;
+  color: #172033;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  box-sizing: border-box;
+  width: min(100% - 32px, 620px);
+  margin: 36px auto;
+  padding: 24px;
+  border: 1px solid #e1e6ef;
+  border-radius: 10px;
+  background: white;
+}
+
+h1 {
+  margin-top: 0;
+}
+
+label {
+  display: block;
+  margin: 18px 0 6px;
+  font-weight: 650;
+}
+
+textarea,
+input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 9px;
+  border: 1px solid #bac5d6;
+  border-radius: 6px;
+  font: inherit;
+}
+
+textarea {
+  resize: vertical;
+}
+
+button {
+  margin-top: 16px;
+  padding: 9px 14px;
+  border: 0;
+  border-radius: 6px;
+  background: #245cdb;
+  color: white;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+#message {
+  min-height: 24px;
+}
+
+section {
+  margin-top: 28px;
+  padding-top: 12px;
+  border-top: 1px solid #e1e6ef;
+}
+
+h2 {
+  font-size: 17px;
+}

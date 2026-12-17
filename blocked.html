@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Focus session active</title>
+  <link rel="stylesheet" href="blocked.css">
+</head>
+<body>
+  <main>
+    <h1>Go back to the problem</h1>
+    <p>This site is blocked while your LeetCode focus session is active.</p>
+    <section aria-labelledby="protocol-heading">
+      <h2 id="protocol-heading">If you're stuck</h2>
+      <ol>
+        <li><strong>0–30 min:</strong> Write a brute-force solution, dry-run it on paper, and note the constraints.</li>
+        <li><strong>30–45 min:</strong> Look only at the problem's topic tags or a one-line hint.</li>
+        <li><strong>After 45 min:</strong> Read the editorial yourself, close it, and re-implement from scratch.</li>
+      </ol>
+    </section>
+    <button id="return" type="button">Return to my problem</button>
+    <p id="message" role="status"></p>
+  </main>
+  <script src="blocked.js"></script>
+</body>
+</html>

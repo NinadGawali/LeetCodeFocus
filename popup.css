@@ -1,0 +1,77 @@
+:root {
+  color-scheme: light;
+  font: 14px/1.45 system-ui, sans-serif;
+  background: #f7f9fc;
+  color: #172033;
+}
+
+body {
+  width: 290px;
+  margin: 0;
+}
+
+main {
+  padding: 18px;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 19px;
+}
+
+p {
+  min-height: 20px;
+  margin: 8px 0 14px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+
+input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #bac5d6;
+  border-radius: 6px;
+  font: inherit;
+}
+
+.buttons {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+button {
+  flex: 1;
+  padding: 9px;
+  border: 0;
+  border-radius: 6px;
+  background: #245cdb;
+  color: white;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+button.secondary {
+  background: #e2e7f0;
+  color: #172033;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+#countdown {
+  margin-bottom: 9px;
+  font-weight: 650;
+}
+
+a {
+  color: #245cdb;
+}

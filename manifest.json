@@ -1,0 +1,64 @@
+{
+  "manifest_version": 3,
+  "name": "LeetCode Focus",
+  "version": "1.0.0",
+  "description": "Stay focused on LeetCode by blocking AI sites during timed problem-solving sessions.",
+  "permissions": [
+    "declarativeNetRequest",
+    "storage",
+    "tabs",
+    "alarms"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "LeetCode Focus",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["blocked.html"],
+      "matches": [
+        "*://*.chatgpt.com/*",
+        "*://*.chat.openai.com/*",
+        "*://*.openai.com/*",
+        "*://*.claude.ai/*",
+        "*://*.gemini.google.com/*",
+        "*://*.aistudio.google.com/*",
+        "*://*.copilot.microsoft.com/*",
+        "*://*.github.com/*",
+        "*://*.perplexity.ai/*",
+        "*://*.deepseek.com/*",
+        "*://*.chat.deepseek.com/*",
+        "*://*.grok.com/*",
+        "*://*.x.ai/*",
+        "*://*.poe.com/*",
+        "*://*.you.com/*",
+        "*://*.phind.com/*",
+        "*://*.blackbox.ai/*",
+        "*://*.huggingface.co/*",
+        "*://*.mistral.ai/*",
+        "*://*.chat.mistral.ai/*",
+        "*://*.meta.ai/*",
+        "*://*.qwen.ai/*",
+        "*://*.kimi.com/*",
+        "*://*.manus.im/*"
+      ]
+    }
+  ]
+}

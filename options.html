@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LeetCode Focus options</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main>
+    <h1>LeetCode Focus options</h1>
+    <form id="settings">
+      <label for="allowlist">Allowed reference-site domains (one per line)</label>
+      <textarea id="allowlist" rows="7" spellcheck="false"></textarea>
+      <label for="default-minutes">Default focus duration (minutes)</label>
+      <input id="default-minutes" type="number" min="1" max="1440" step="1">
+      <button type="submit">Save settings</button>
+    </form>
+    <p id="message" role="status"></p>
+    <section aria-labelledby="counter-heading">
+      <h2 id="counter-heading">Blocked AI-site navigations</h2>
+      <p id="counter">Loading…</p>
+    </section>
+  </main>
+  <script src="options.js"></script>
+</body>
+</html>

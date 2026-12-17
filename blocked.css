@@ -1,0 +1,46 @@
+:root {
+  color-scheme: light;
+  font: 16px/1.55 system-ui, sans-serif;
+  background: #f3f6fb;
+  color: #172033;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  box-sizing: border-box;
+  width: min(100% - 32px, 680px);
+  margin: 8vh auto;
+  padding: 30px;
+  border: 1px solid #e1e6ef;
+  border-radius: 12px;
+  background: white;
+  box-shadow: 0 12px 40px rgb(23 32 51 / 8%);
+}
+
+h1 {
+  margin-top: 0;
+  font-size: 28px;
+}
+
+li {
+  margin: 12px 0;
+}
+
+button {
+  margin-top: 14px;
+  padding: 11px 16px;
+  border: 0;
+  border-radius: 6px;
+  background: #245cdb;
+  color: white;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+#message {
+  min-height: 24px;
+}
